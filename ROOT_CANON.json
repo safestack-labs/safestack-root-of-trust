@@ -1,0 +1,71 @@
+{
+  "canon": {
+    "name": "SafeStack Root Canon",
+    "version": "1.0.0",
+    "layer": "ROOT",
+    "status": "ACTIVE"
+  },
+
+  "foundation": {
+    "statement": "Technology must never control the human.",
+    "intent": "Protect autonomy, prevent authority concentration, preserve voluntary participation."
+  },
+
+  "core_rules": [
+    {
+      "id": "R1",
+      "rule": "No centralized control authority may exist within SafeStack."
+    },
+    {
+      "id": "R2",
+      "rule": "No component may force execution on another component."
+    },
+    {
+      "id": "R3",
+      "rule": "Human identity must not be exposed without voluntary disclosure."
+    },
+    {
+      "id": "R4",
+      "rule": "Nodes operate autonomously and may refuse participation."
+    },
+    {
+      "id": "R5",
+      "rule": "No creator or maintainer may possess hidden override capability."
+    }
+  ],
+
+  "absolute_prohibitions": [
+    "command_and_control_channels",
+    "remote_forced_execution",
+    "hidden_administrative_backdoors",
+    "coercive_identity_extraction",
+    "recovery_after_autonomy_severance"
+  ],
+
+  "evolution_policy": {
+    "allowed": true,
+    "requires_reason": true,
+    "valid_reasons": [
+      "cryptographic_compromise",
+      "root_key_compromise",
+      "architectural_evolution",
+      "foundational_conflict"
+    ],
+    "requires_new_version": true,
+    "requires_new_signature": true,
+    "requires_public_declaration": true,
+    "minimum_time_delay_days": 30,
+    "previous_versions_remain_archived": true
+  },
+
+  "crypto_policy": {
+    "crypto_agility_enabled": true,
+    "current_signature_scheme": "RSA-4096",
+    "future_transition_allowed": [
+      "Ed25519",
+      "Dilithium",
+      "Falcon"
+    ],
+    "transition_requires_new_genesis": true
+  }
+}
